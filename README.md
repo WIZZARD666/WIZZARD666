@@ -39,6 +39,6 @@ T.S.U. en Informática y estudiante de último año de Ingeniería en Informáti
 ### 📊 Estadísticas en GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=WIZZARD666&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=WIZZARD666&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://streak-stats.demolab.com?user=WIZZARD666&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=WIZZARD666&theme=tokyonight" height="165" />
 </p>
